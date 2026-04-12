@@ -1,0 +1,55 @@
+# === Python/Django Byte-compiled files ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === Environment & Virtual Environments ===
+.env
+.venv/
+env/
+venv/
+ENV/
+*.bak
+*.swp
+
+# === Django Specifics ===
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+*.log
+
+# Collected static files (avoid bloat)
+static/
+# User-uploaded files
+media/
+
+# === Dependency Management ===
+# Ignore these if you want to force developers to use local envs
+# .python-version
+# pip-log.txt
+# pip-delete-this-directory.txt
+
+# === IDE & Editor Specifics ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# === Testing & Quality Tools ===
+.pytest_cache/
+.coverage
+htmlcov/
+nosetests.xml
+coverage.xml
+.mypy_cache/
+.tox/
+
+# === Build & Distribution ===
+dist/
+build/
+*.egg-info/
+.installed.cfg
+*.egg
