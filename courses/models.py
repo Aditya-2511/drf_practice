@@ -1,6 +1,7 @@
 from django.db import models
 from django.contrib.auth.models import User
 from django.core.validators import MinValueValidator, MaxValueValidator
+from django.db.models import Avg
 
 # Model 1: CATEGORY (Parent table)
 
@@ -193,7 +194,7 @@ class Course(models.Model):
             ("can_publish_course", "Can publish/unpublish courses"),
             ("can_approve_reviews", "Can approve course reviews"),
         ]
-        
+
 # Model 4
 
 class Student(models.Model):
